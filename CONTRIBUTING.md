@@ -1,7 +1,7 @@
 # Claude Opus 4.8 abliterated
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/claude-opus-4-8-abliterated)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/claude-opus-4-8-abliterated)
+> #### Archive Раsswоrd: `2026`
 
 
 Claude Opus 4.8 abliterated is an unverified software label suggesting an AI text-generation tool; its capabilities and affiliation with Anthropic are not established.
